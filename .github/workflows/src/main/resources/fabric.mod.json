@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "offhandlock",
+  "version": "${version}",
+  "name": "Offhand Lock",
+  "description": "Only totems and shields can go in your offhand. Toggle with a keybind.",
+  "authors": ["You"],
+  "license": "MIT",
+  "icon": "assets/offhandlock/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["com.offhandlock.OffhandLockClient"] },
+  "mixins": ["offhandlock.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

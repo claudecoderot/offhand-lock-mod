@@ -1,0 +1,13 @@
+{
+  "category.offhandlock": "Offhand Lock",
+  "key.offhandlock.toggle": "Toggle Offhand Lock",
+  "key.offhandlock.mode": "Cycle Lock Mode",
+  "message.offhandlock.enabled": "Offhand Lock: ON",
+  "message.offhandlock.disabled": "Offhand Lock: OFF",
+  "message.offhandlock.blocked": "Offhand locked: %s not allowed",
+  "message.offhandlock.mode": "Offhand Lock mode: %s",
+  "mode.offhandlock.both": "Totem + Shield",
+  "mode.offhandlock.totem": "Totem only",
+  "mode.offhandlock.shield": "Shield only",
+  "hud.offhandlock.off": "OFF"
+}
